@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Secrets and local files
+.env
+*.log
+.DS_Store

@@ -1,0 +1,15 @@
+# Runtime dependencies (versions verified against PyPI on 2026-12-15)
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pymongo==4.20.3
+google-genai==3.9.0
+pyjwt==2.15.1
+argon2-cffi==25.1.0
+python-multipart==0.0.34
+pypdf==7.4.0
+numpy==2.5.5
+opentelemetry-api==1.46.1
+opentelemetry-sdk==1.46.1
+opentelemetry-exporter-otlp-proto-http==1.46.1
